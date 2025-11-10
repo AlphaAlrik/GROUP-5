@@ -1,0 +1,82 @@
+Apple Diseases:
+
+Apple - Apple scab
+Apple - Black rot
+Apple - Cedar apple rust
+Apple - Healthy
+
+Blueberry:
+
+Blueberry - Healthy
+
+Cherry:
+
+Cherry - Healthy
+Cherry - Powdery mildew
+
+Corn (Maize):
+
+Corn - Cercospora leaf spot (Gray leaf spot)
+Corn - Common rust
+Corn - Healthy
+Corn - Northern Leaf Blight
+
+Grape:
+
+Grape - Black rot
+Grape - Esca (Black Measles)
+Grape - Healthy
+Grape - Leaf blight (Isariopsis leaf spot)
+
+Orange:
+
+Orange - Huanglongbing (Citrus greening)
+
+Peach:
+
+Peach - Bacterial spot
+Peach - Healthy
+
+Pepper (Bell Pepper):
+
+Pepper bell - Bacterial spot
+Pepper bell - Healthy
+
+Potato:
+
+Potato - Early blight
+Potato - Healthy
+Potato - Late blight
+
+Raspberry:
+
+Raspberry - Healthy
+
+Soybean:
+
+Soybean - Healthy
+
+Squash:
+
+Squash - Powdery mildew
+
+Strawberry:
+
+Strawberry - Healthy
+Strawberry - Leaf scorch
+
+Tomato:
+
+Tomato - Bacterial spot
+Tomato - Early blight
+Tomato - Healthy
+Tomato - Late blight
+Tomato - Leaf Mold
+Tomato - Septoria leaf spot
+Tomato - Spider mites (Two-spotted spider mite)
+Tomato - Target Spot
+Tomato - Tomato mosaic virus
+Tomato - Tomato Yellow Leaf Curl Virus
+
+
+Total: 38 classes (including healthy categories for different plants)
